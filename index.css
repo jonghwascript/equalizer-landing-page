@@ -1,0 +1,122 @@
+/* ==========================================================
+   Design Tokens — from design/token.png
+   1rem = 16px
+   ========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap");
+
+:root {
+  /* ---------- Colors ---------- */
+  --color-cyan: #66e2dc;     /* hsl(177, 68%, 64%) */
+  --color-orange: #fa7453;   /* hsl(12, 94%, 65%) */
+  --color-yellow: #ffb964;   /* hsl(33, 100%, 70%) */
+  --color-white: #fcfaf9;    /* hsl(20, 33%, 98%) */
+  --color-slate: #191826;    /* hsl(244, 23%, 12%) */
+
+  /* ---------- Font ---------- */
+  --font-family: "IBM Plex Sans", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  /* ---------- Typography presets ---------- */
+  /* Preset 1: 88px / 100% / -1px / Bold */
+  --text-preset-1-size: 5.5rem;
+  --text-preset-1-line-height: 1;
+  --text-preset-1-letter-spacing: -0.0625rem;
+  --text-preset-1-weight: var(--font-weight-bold);
+
+  /* Preset 2: 64px / 100% / 0 / Bold */
+  --text-preset-2-size: 4rem;
+  --text-preset-2-line-height: 1;
+  --text-preset-2-letter-spacing: 0;
+  --text-preset-2-weight: var(--font-weight-bold);
+
+  /* Preset 3: 40px / 110% / 0 / Bold */
+  --text-preset-3-size: 2.5rem;
+  --text-preset-3-line-height: 1.1;
+  --text-preset-3-letter-spacing: 0;
+  --text-preset-3-weight: var(--font-weight-bold);
+
+  /* Preset 4: 20px / 150% / 0 / Regular */
+  --text-preset-4-size: 1.25rem;
+  --text-preset-4-line-height: 1.5;
+  --text-preset-4-letter-spacing: 0;
+  --text-preset-4-weight: var(--font-weight-regular);
+
+  /* Preset 5 Bold: 16px / 150% / 0 / Bold */
+  --text-preset-5-bold-size: 1rem;
+  --text-preset-5-bold-line-height: 1.5;
+  --text-preset-5-bold-letter-spacing: 0;
+  --text-preset-5-bold-weight: var(--font-weight-bold);
+
+  /* Preset 5: 16px / 150% / 0 / Regular (sample renders as regular) */
+  --text-preset-5-size: 1rem;
+  --text-preset-5-line-height: 1.5;
+  --text-preset-5-letter-spacing: 0;
+  --text-preset-5-weight: var(--font-weight-regular);
+
+  /* Preset 6: 18px / 180% / 0 / Bold */
+  --text-preset-6-size: 1.125rem;
+  --text-preset-6-line-height: 1.8;
+  --text-preset-6-letter-spacing: 0;
+  --text-preset-6-weight: var(--font-weight-bold);
+
+  /* ---------- Spacing ---------- */
+  --spacing-100: 0.5rem;    /* 8px */
+  --spacing-200: 1rem;      /* 16px */
+  --spacing-250: 1.25rem;   /* 20px */
+  --spacing-300: 1.5rem;    /* 24px */
+  --spacing-400: 2rem;      /* 32px */
+  --spacing-500: 2.5rem;    /* 40px */
+  --spacing-600: 3rem;      /* 48px */
+  --spacing-700: 3.5rem;    /* 56px */
+  --spacing-800: 4rem;      /* 64px */
+  --spacing-1000: 5rem;     /* 80px */
+  --spacing-1600: 8rem;     /* 128px */
+  --spacing-2500: 12.5rem;  /* 200px */
+}
+
+/* ===== 리셋 ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-family);
+}
