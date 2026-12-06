@@ -3,8 +3,6 @@
    1rem = 16px
    ========================================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap");
-
 :root {
   /* ---------- Colors ---------- */
   --color-cyan: #66e2dc; /* hsl(177, 68%, 64%) */
