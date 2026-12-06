@@ -319,7 +319,6 @@ body {
 
   .c-header {
     width: min(100%, 768px);
-    margin-inline: auto;
   }
 
   .c-hero__title {
@@ -401,7 +400,7 @@ body {
   }
 }
 
-@media (min-width: 64em) {
+@media (min-width: 80em) {
   body {
     background:
       url("./assets/bg-main-desktop.png"), url("./assets/bg-pattern-1.svg");
@@ -422,6 +421,7 @@ body {
     padding-inline: 0;
   }
 
+  .c-header,
   .c-main,
   .c-footer {
     margin-inline: auto;
