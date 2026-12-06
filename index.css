@@ -271,7 +271,7 @@ body {
   padding-inline: 20px;
 }
 
-.c-hero_logo,
+.c-header__logo,
 .c-footer__logo {
   width: 144px;
   height: 32px;
