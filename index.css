@@ -233,7 +233,6 @@ body {
 }
 
 .c-premium__link {
-  display: block;
   padding: var(--spacing-200) var(--spacing-400);
   width: 100%;
   border-radius: 12px;
