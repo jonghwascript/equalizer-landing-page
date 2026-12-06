@@ -266,6 +266,22 @@ body {
   color: var(--color-slate);
 }
 
+.premium__link--black:hover,
+.premium__link--black:focus-visible {
+  background-color: var(--color-cyan);
+  color: var(--color-slate);
+}
+
+.premium__link--black:hover .c-premium__icon,
+.premium__link--black:focus-visible .c-premium__icon {
+  filter: brightness(0);
+}
+
+.premium__link--white:hover,
+.premium__link--white:focus-visible {
+  background-color: var(--color-yellow);
+}
+
 .c-footer {
   padding-block-start: var(--spacing-800);
   padding-block-end: var(--spacing-1000);
