@@ -336,16 +336,24 @@ body {
   }
 
   .c-hero__wrapper {
-    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
     width: clamp(680px, calc(177.143px + 65.476vw), 1120px);
+    margin-block-start: 110px;
     margin-inline: auto;
+  }
+
+  .c-illustration,
+  .c-premium {
+    grid-area: 1 / 1;
   }
 
   .c-illustration {
     min-height: 600px;
     padding-inline: var(--spacing-550);
     border-radius: 12px;
-    margin-block-start: 110px;
+    margin-block-start: 0;
     background: var(--color-slate) url("./assets/bg-pattern-2.svg") no-repeat;
     background-size: 312px 468px;
     background-position: center bottom -88px;
@@ -360,13 +368,20 @@ body {
   }
 
   .c-premium {
-    position: absolute;
+    justify-self: end;
+    z-index: 1;
     width: 356px;
-    height: 628px;
+    min-height: 628px;
+    margin-block-start: 86px;
+    margin-inline-end: var(--spacing-800);
+    padding-block-end: 53px;
     padding-inline: var(--spacing-600);
     border-radius: 16px;
-    bottom: -114px;
-    right: var(--spacing-800);
+    overflow-wrap: anywhere;
+  }
+
+  .c-premium__price {
+    flex-wrap: wrap;
   }
 
   .c-premium__title {
@@ -383,7 +398,7 @@ body {
   }
 
   .c-footer {
-    margin-block-start: var(--spacing-2500);
+    margin-block-start: 86px;
     padding-inline: var(--spacing-500);
   }
 
@@ -451,8 +466,11 @@ body {
     letter-spacing: var(--text-preset-4-letter-spacing);
   }
 
-  .c-illustration {
+  .c-hero__wrapper {
     margin-block-start: var(--spacing-2500);
+  }
+
+  .c-illustration {
     background-position: top left 368px;
   }
 
@@ -464,18 +482,22 @@ body {
 
   .c-premium {
     width: 512px;
-    height: 632px;
-    margin-block-start: var(--spacing-700);
+    min-height: 632px;
+    margin-block-start: 89px;
+    padding-block-end: 63px;
     padding-inline: var(--spacing-700);
-    bottom: -121px;
   }
 
   .c-premium__price{
-    height: 70px;
+    min-height: 70px;
   }
 
   .c-premium__description{
     font-size: var(--text-preset-4-size);
+  }
+
+  .c-footer {
+    margin-block-start: 79px;
   }
 
   .c-footer__wrapper{
