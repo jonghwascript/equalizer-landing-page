@@ -30,7 +30,7 @@ The challenge asks for a landing page that adapts to the user's screen size and 
 
 - [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/equalizer-landing-page-7VJ4gp3DE)
 - [Source repository](https://github.com/jonghwascript/equalizer-landing-page)
-- [GitHub Pages address](https://jonghwascript.github.io/equalizer-landing-page/) (deployment pending)
+- [GitHub Pages address](https://jonghwascript.github.io/equalizer-landing-page/)
 
 Open `index.html` in a browser to preview the site locally.
 
