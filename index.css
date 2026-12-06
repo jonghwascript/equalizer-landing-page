@@ -120,7 +120,8 @@ button {
 body {
   min-height: 100vh;
   font-family: var(--font-family);
-  background: url("./assets/bg-main-mobile.png") no-repeat;
+  background-image: url("./assets/bg-main-mobile.png");
+  background-repeat: no-repeat;
   background-size: 630px auto; /* 582 × 1.08 */
   background-position: left 50px top -240px; /* 청록 중심 → (375, 40) */
 }
@@ -306,9 +307,8 @@ body {
 
 @media (min-width: 48em) {
   body {
-    background:
+    background-image:
       url("./assets/bg-main-tablet.png"), url("./assets/bg-pattern-1.svg");
-    background-repeat: no-repeat, no-repeat;
     background-size:
       384px 655px,
       267px 400px;
@@ -402,9 +402,8 @@ body {
 
 @media (min-width: 80em) {
   body {
-    background:
+    background-image:
       url("./assets/bg-main-desktop.png"), url("./assets/bg-pattern-1.svg");
-    background-repeat: no-repeat, no-repeat;
     background-size:
       384px 655px,
       312px 468px;
